@@ -10,3 +10,11 @@ h1{
 p{
     color: #555;
 }
+h2{
+    color:#eef2f3;
+}
+ul{
+    list-style:square;
+    text-align: left;
+    display: :inline-block;
+}
